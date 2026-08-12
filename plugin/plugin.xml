@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin>
+    <name>UltraVNC Plugin</name>
+    <version>1.0.0</version>
+
+    <description>
+        UltraVNC integration for Spark.
+        Adds quick connection and user information (IP, network path, groups)
+        directly in chat window.
+    </description>
+
+    <minSparkVersion>2.8.0</minSparkVersion>
+
+    <classpath>
+        <jar>lib/ultravnc-classes.jar</jar>
+    </classpath>
+    <class>io.github.example.spark.ultravnc.UltraVNCPlugin</class>
+</plugin>

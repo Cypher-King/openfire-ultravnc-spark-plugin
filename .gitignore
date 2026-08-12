@@ -1,0 +1,40 @@
+# Maven / Java build output
+target/
+build/
+out/
+dist/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE / editor files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs / temporary files
+*.log
+*.tmp
+*.bak
+*.old
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+config.json
+config.local.json
+application-local.properties
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.key
+*.pem
