@@ -183,13 +183,13 @@ mvn clean package
 Реальные пароли и производственные параметры не должны храниться в Git-репозитории.
 
 ## Скриншоты
-```markdown
+
 ![Действие удалённой поддержки](screenshots/spark-chat-action.png)
 
 ![Настройки плагина](screenshots/plugin-settings.png)
 
 ![Информация о пользователе](screenshots/user-information.png)
-```
+
 
 ## Результат
 
